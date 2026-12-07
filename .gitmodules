@@ -1,0 +1,3 @@
+[submodule "vendor/academic-research-skills-codex"]
+	path = vendor/academic-research-skills-codex
+	url = https://github.com/Imbad0202/academic-research-skills-codex.git
