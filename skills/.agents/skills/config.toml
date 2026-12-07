@@ -1,0 +1,18 @@
+[[skills.config]]
+path = "skills/nature-polishing/SKILL.md"
+enabled = true
+[[skills.config]]
+path = "skills/nature-figure/SKILL.md"
+enabled = true
+[[skills.config]]
+path = "skills/nature-citation/SKILL.md"
+enabled = true
+[[skills.config]]
+path = "skills/nature-reader/SKILL.md"
+enabled = true
+[[skills.config]]
+path = "skills/nature-writing/SKILL.md"
+enabled = true
+[[skills.config]]
+path = "skills/nature-response/SKILL.md"
+enabled = true
